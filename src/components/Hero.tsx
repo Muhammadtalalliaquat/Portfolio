@@ -49,7 +49,11 @@ export default function Hero() {
           <a href="#projects" className="btn-primary">
             View Projects
           </a>
-          <a href="/updated-Talal_resume.pdf" download className="btn-secondary">
+          <a
+            href="/updated_Talal_resume.pdf"
+            download
+            className="btn-secondary"
+          >
             Download Resume
           </a>
         </div>

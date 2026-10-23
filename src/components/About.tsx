@@ -12,11 +12,7 @@ export default function About() {
           user-friendly, and innovative web applications. I love turning ideas
           into seamless digital experiences.
         </p>
-        <a
-          href="/updated-Talal_resume.pdf"
-          download
-          className="btn-primary mt-6"
-        >
+        <a href="/updated_Talal_resume.pdf" download className="btn-primary mt-6">
           Download Resume
         </a>
       </div>

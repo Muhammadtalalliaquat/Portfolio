@@ -197,6 +197,14 @@ export const achievements: Achievement[] = [
     alt: "NED Academy Database Management certificate",
     link: "https://drive.google.com/file/d/16IK9BwgqgZEb2wZCRDL4sAy9tH2eShr7/view",
   },
+  {
+    id: 4,
+    title: "AI Fundamentals",
+    issuer: "Google / Coursera",
+    image: "/Coursera.png",
+    alt: "Coursera AI Fundamentals certificate",
+    link: "https://www.coursera.org/account/accomplishments/certificate/BASV101CVBAB",
+  },
 ];
 
 export const navItems = [
