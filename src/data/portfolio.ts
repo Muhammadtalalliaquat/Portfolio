@@ -65,12 +65,12 @@ export const techColors: Record<string, string> = {
 export const projectsData: Project[] = [
   {
     id: 1,
-    name: "Desktop Application IPTV",
+    name: "Xstream Media Player",
     description:
-      "A desktop application for streaming IPTV content with a user-friendly interface.",
-    url: "https://github.com/Muhammadtalalliaquat/IPTV-desktop-application",
+      "A desktop application for streaming IPTV content with a user-friendly interface. Download and install the app from the Microsoft Store.",
+    url: "https://github.com/Muhammadtalalliaquat/Xstream-Media-Player-Releases",
     kind: "github",
-    isPrivate: true,
+    // isPrivate: true,
     technologies: ["Electron.js", "Vite", "React.js", "Typescript"],
   },
   {
